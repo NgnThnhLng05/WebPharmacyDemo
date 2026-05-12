@@ -1,0 +1,25 @@
+{
+  "flashSales": [
+    {
+      "id": 1,
+      "startTime": "17:00",
+      "endTime": "18:59",
+      "date": "2026-05-06",
+      "status": "live"
+    },
+    {
+      "id": 2,
+      "startTime": "20:00",
+      "endTime": "21:59",
+      "date": "2026-05-06",
+      "status": "upcoming"
+    },
+    {
+      "id": 3,
+      "startTime": "14:00",
+      "endTime": "15:59",
+      "date": "2026-05-07",
+      "status": "upcoming"
+    }
+  ]
+}

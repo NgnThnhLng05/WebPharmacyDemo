@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhà thuốc Như Ý</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="page-header">
+            <div class="topbar">
+                <span>Góc sức khỏe</span>
+                <span>Hotline 0947176979</span>
+            </div>
+
+            <div class="main-header">
+                <a class="brand" href="#">
+                    <span class="brand-logo">+</span>
+                    <div class="brand-text">
+                        <span class="brand-label">Nhà thuốc</span>
+                        <span class="brand-name">NHƯ Ý</span>
+                    </div>
+                </a>
+
+                <nav class="main-nav">
+                    <a href="#">Thuốc</a>
+                    <a href="#">Tra cứu bệnh</a>
+                    <a href="#">Thực phẩm bảo vệ sức khỏe</a>
+                    <a href="#">Mẹ và bé</a>
+                    <div class="nav-dropdown">
+                        <a href="#" class="dropdown-toggle">Danh mục ▾</a>
+                        <div class="dropdown-menu">
+                            <a href="#vitamin-section">Vitamin - Khoáng chất</a>
+                            <a href="#sunscreen-section">Bảo vệ da mùa nắng</a>
+                            <a href="#eye-section">Mắt</a>
+                            <a href="#health-section">Tra cứu bệnh</a>
+                            <a href="#seasonal-section">Bệnh theo mùa</a>
+                        </div>
+                    </div>
+                    <a href="labthuchanh.html">Bài Tập Thực Hành</a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="icon-btn">🔔</button>
+                    <button class="icon-btn cart-btn" type="button">
+                        🛒
+                        <span class="cart-badge hidden" id="cartCountBadge">0</span>
+                    </button>
+                    <button class="login-btn">Xin chào - Đăng nhập</button>
+                </div>
+            </div>
+
+            <div class="search-wrap">
+                <input type="search" placeholder="Bạn đang tìm gì hôm nay...">
+            </div>
+        </header>
+
+        <main class="page-main">
+            <section class="hero-block">
+                <div class="hero-top">
+                    <article class="hero-card hero-card-1">
+                        <div class="hero-card-tag"></div>
+                        <div class="hero-card-number"></div>
+                        <p class="hero-card-text"></p>
+                        <button class="btn btn-primary">Mua ngay</button>
+                    </article>
+
+                    <article class="hero-card hero-card-2">
+                        <div class="hero-card-tag"></div>
+                        <p class="hero-card-text"></p>
+                        <button class="btn btn-light">Xem ngay</button>
+                    </article>
+                </div>
+
+                <div class="hero-banners">
+                    <article class="mini-banner mini-banner-left">
+                        <div class="mini-banner-title"></div>
+                        <button class="btn btn-outline">Tham gia ngay</button>
+                    </article>
+                    <div class="hero-banners-right">
+                        <article class="mini-banner mini-banner-right-top">
+                            <div class="mini-banner-title"></div>
+                            <button class="btn btn-secondary">Tra cứu ngay</button>
+                        </article>
+                        <article class="mini-banner mini-banner-right-bottom">
+                            <div class="mini-banner-title"></div>
+                            <button class="btn btn-secondary">Tra cứu ngay</button>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quick-links">
+                <article class="quick-card">
+                    <a href="#">
+                        <div class="quick-icon">📄</div>
+                        <p>Đơn thuốc của tôi</p>
+                    </a>
+                </article>
+                <article class="quick-card">
+                    <a href="#">
+                        <div class="quick-icon">🩺</div>
+                        <p>Dược sĩ 24/7</p>
+                    </a>
+                </article>
+                <article class="quick-card">
+                    <a href="#">
+                        <div class="quick-icon">📋</div>
+                        <p>Lịch sử khám bệnh</p>
+                    </a>
+                </article>
+                <article class="quick-card">
+                    <a href="#">
+                        <div class="quick-icon">📅</div>
+                        <p>Đặt lịch hẹn mới</p>
+                    </a>
+                </article>
+                <article class="quick-card">
+                    <a href="#">
+                        <div class="quick-icon">🚑</div>
+                        <p>Hỗ trợ khẩn cấp</p>
+                    </a>
+                </article>
+            </section>
+
+            <section class="flash-sale-section">
+                <div class="flash-sale-top">
+                    <div class="flash-sale-left">
+                        <span class="flash-label">FLASH SALE</span>
+                        <div class="countdown-timer-compact">
+                            <div class="timer-line">
+                                <span id="timer-hours">02</span><span class="timer-dot">:</span><span id="timer-minutes">30</span><span class="timer-dot">:</span><span id="timer-seconds">45</span>
+                            </div>
+                        </div>
+                        <span class="flash-status">Đang diễn ra</span>
+                    </div>
+                    <div class="flash-sale-right">
+                        <div class="flash-box">
+                            <span>17:00 - 16:59 &nbsp&nbsp&nbsp&nbsp 20/05</span>
+                            <small>Sắp diễn ra</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-row">
+                    <article class="product-card">
+                        <img src="../../assets/images/image-1.png" alt="Tăm bông Kamicare" class="product-image">
+                        <p class="product-desc">Tăm bông KamiCare hộp tròn dành cho trẻ em từ sơ sinh (200 que)</p>
+                        <span class="product-price">19.000 đ/Hộp</span>
+                        <span class="original-price">38.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                    <article class="product-card">
+                        <img src="../../assets/images/image-2.png" alt="Nước súc miệng Pearlie" class="product-image">
+                        <p class="product-desc">Nước Súc Miệng Pearlie White Chlor-Rinse Plus (250ml)</p>
+                        <span class="product-price">99.000 đ/Chai</span>
+                        <span class="original-price">175.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                    <article class="product-card">
+                        <img src="../../assets/images/image-3.png" alt="Bông tẩy trang tròn" class="product-image">
+                        <p class="product-desc">Bông tẩy trang tròn KamiCare Cotton Pads (120 miếng)</p>
+                        <span class="product-price">19.000 đ/Túi</span>
+                        <span class="original-price">39.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                    <article class="product-card">
+                        <img src="../../assets/images/image-4.png" alt="Kem tẩy lông Veet Pure" class="product-image">
+                        <p class="product-desc">Kem tẩy lông Veet Pure 50g cho da, hiệu quả chỉ từ 3 đến 6 phút</p>
+                        <span class="product-price">59.000 đ/Túyp</span>
+                        <span class="original-price">70.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                    <article class="product-card">
+                        <img src="../../assets/images/image-5.png" alt="Chỉ nha khoa Oral-B" class="product-image">
+                        <p class="product-desc">Chỉ nha khoa Oral-B Essential Floss (6 cuộn)</p>
+                        <span class="product-price">29.000 đ/Cuộn</span>
+                        <span class="original-price">49.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                    <article class="product-card">
+                        <img src="../../assets/images/image-21.png" alt="Bàn Chải Đánh Răng" class="product-image">
+                        <p class="product-desc">Bàn Chải Đánh Răng CLOSE UP Precision Clean (hộp 1 cái)</p>
+                        <span class="product-price">40.000 đ/Cây</span>
+                        <span class="original-price">51.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                     <article class="product-card">
+                        <img src="../../assets/images/image-22.png" alt="Nước Súc Miệng LISTERINE" class="product-image">
+                        <p class="product-desc">Nước Súc Miệng LISTERINE Tartar Protection Giảm Mảng Bám (Chai 750ml)</p>
+                        <span class="product-price">169.000 đ/Chai</span>
+                        <span class="original-price">191.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                    <article class="product-card">
+                        <img src="../../assets/images/image-23.png" alt="Kem Đánh Răng COLGATE" class="product-image">
+                        <p class="product-desc">Kem Đánh Răng COLGATE Hương Dâu Tây Cho Trẻ Em 3-5 Tuổi (tuýp 80g)</p>
+                        <span class="product-price">49.000 đ/Tuýp</span>
+                        <span class="original-price">59.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                    <article class="product-card">
+                        <img src="../../assets/images/image-24.png" alt="Lăn Khử Mùi X-MEN" class="product-image">
+                        <p class="product-desc">Lăn Khử Mùi X-MEN FOR BOSS INTENSE (Chai 50ml)</p>
+                        <span class="product-price">65.000 đ/Chai</span>
+                        <span class="original-price">83.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                    <article class="product-card">
+                        <img src="../../assets/images/image-25.png" alt="Băng Vệ Sinh Hằng Ngày" class="product-image">
+                        <p class="product-desc">Băng Vệ Sinh Hằng Ngày KOTEX Hương Tự Nhiên (20 Miếng)</p>
+                        <span class="product-price">20.000 đ/Gói</span>
+                        <span class="original-price">30.000 đ</span>
+                        <button class="btn btn-buy">+ Chọn mua</button>
+                    </article>
+                </div>
+            </section>
+
+            <section class="category-section" id="vitamin-section">
+                <div class="category-header">
+                    <h2>Vitamin - Khoáng chất</h2>
+                </div>
+                <div class="carousel-wrapper">
+                    <div class="product-row" id="vitamin-row">
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-6.png" alt="Canxi Gold" class="product-image">
+                            <p class="product-desc">Siro bổ sung canxi & vitamin D3, K2 cho cơ thể Canxi-D3-K2 Kingphar (6 vỉ x 5 ống x 5ml)</p>
+                            <span class="product-price">115.000 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-7.png" alt="Omega 3 Power" class="product-image">
+                            <p class="product-desc">Viên uống hỗ trợ sức khoẻ tim mạch, giảm mỡ máu, tốt cho não và thị lực Omega 3 Power DAO Nordic Health (120 viên)</p>
+                            <span class="product-price">330.000 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-8.png" alt="Canxi + Vitamin D" class="product-image">
+                            <p class="product-desc">Viên uống bổ sung canxi, giúp tăng chiều cao cho trẻ NutriGrow Nutrimed (60 viên)</p>
+                            <span class="product-price">480.000 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-9.png" alt="Immuvita" class="product-image">
+                            <p class="product-desc">Viên uống bổ sung vitamin và khoáng chất cho cơ thể, tăng sức khỏe Immuvita Easylife (100 viên)</p>
+                            <span class="product-price">410.000 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-10.png" alt="Viên sủi sắt" class="product-image">
+                            <p class="product-desc">Viên sủi giúp bổ sung các vitamin Kudos Daily Vitamins Plus Biotin & Ginseng hương cam (20 viên)</p>
+                            <span class="product-price">125.000 đ/Túyp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-26.png" alt="Viên nén Obimin" class="product-image">
+                            <p class="product-desc">Viên nén Obimin bổ sung vitamin và khoáng chất cho phụ nữ có thai và cho con bú (3 vỉ x 10 viên)</p>
+                            <span class="product-price">24.000 đ/Vỉ</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-27.png" alt="Viên nén Obimin" class="product-image">
+                            <p class="product-desc">Viên nén Obimin bổ sung vitamin và khoáng chất cho phụ nữ có thai và cho con bú (3 vỉ x 10 viên)</p>
+                            <span class="product-price">24.000 đ/Vỉ</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                    </div>
+                    <button class="arrow-btn prev-btn hidden" type="button" data-target="vitamin-row" aria-label="Quay lại Vitamin">
+                        <img src="../../assets/icons/arrow-right.png" alt="Prev">
+                    </button>
+                    <button class="arrow-btn next-btn" type="button" data-target="vitamin-row" aria-label="Xem thêm Vitamin">
+                        <img src="../../assets/icons/arrow-right.png" alt="Next">
+                    </button>
+                </div>
+            </section>
+
+            <section class="category-section" id="sunscreen-section">
+                <div class="category-header">
+                    <h2>Bảo vệ da mùa nắng</h2>
+                </div>
+                <div class="carousel-wrapper">
+                    <div class="product-row" id="sunscreen-row">
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-11.png" alt="Sữa chống nắng Anessa" class="product-image">
+                            <p class="product-desc">Sữa chống nắng kiềm dầu Anessa Perfect UV Sunscreen Skincare Milk Na SPF50+ PA++++ 60ml</p>
+                            <span class="product-price">464.000 đ/Túyp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-12.png" alt="Sunplay" class="product-image">
+                            <p class="product-desc">Tinh chất chống nắng nâng tone sáng hồng Sunplay Tone Up UV Essence Rohto SPF50+ Pa++++ 50g</p>
+                            <span class="product-price">157.000 đ/Túyp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-13.png" alt="Tranex" class="product-image">
+                            <p class="product-desc">Kem chống nắng ngừa nám, trắng da Transino Whitening UV Protector SPF50+ PA++++ 30ml</p>
+                            <span class="product-price">576.000 đ/Túyp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-14.png" alt="Neutrogena" class="product-image">
+                            <p class="product-desc">Kem chống nắng nâng tông nhẹ Sắc Ngọc Khang SPF 50+ PA++++ 50g</p>
+                            <span class="product-price">166.000 đ/Túyp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-15.png" alt="Skin Aqua SPF50+" class="product-image">
+                            <p class="product-desc">Sữa chống nắng Sunplay Skin Aqua SPF50+ Clear White dưỡng trắng da, mịn màng (25g)</p>
+                            <span class="product-price">135.000 đ/Túyp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-4.png" alt="Gel chống nắng" class="product-image">
+                            <p class="product-desc">Gel chống nắng Sunplay SPF50+ Clear White dưỡng trắng da, mịn màng (25g)</p>
+                            <span class="product-price">149.000 đ/Túyp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                    </div>
+                    <button class="arrow-btn prev-btn hidden" type="button" data-target="sunscreen-row" aria-label="Quay lại Bảo vệ da mùa nắng">
+                        <img src="../../assets/icons/arrow-right.png" alt="Prev">
+                    </button>
+                    <button class="arrow-btn next-btn" type="button" data-target="sunscreen-row" aria-label="Xem thêm Bảo vệ da mùa nắng">
+                        <img src="../../assets/icons/arrow-right.png" alt="Next">
+                    </button>
+                </div>
+            </section>
+
+            <section class="category-section" id="eye-section">
+                <div class="category-header">
+                    <h2>Mắt</h2>
+                </div>
+                <div class="carousel-wrapper">
+                    <div class="product-row" id="eye-row">
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-16.png" alt="Refresh Tears" class="product-image">
+                            <p class="product-desc">Thuốc nhỏ mắt Refresh Tears Allergan giảm khô mắt, mắt đỏ (15ml)</p>
+                            <span class="product-price">81.000 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-17.png" alt="OSLA Merop" class="product-image">
+                            <p class="product-desc">Thuốc nhỏ mắt OSLA Merap giúp cải thiện các triệu chứng như khô mắt, mỏi mắt, ngứa mắt, kích ứng mắt và ghèn rỉ mắt (15ml)</p>
+                            <span class="product-price">54.000 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-18.png" alt="Eyelight Vita" class="product-image">
+                            <p class="product-desc">Thuốc nhỏ mắt Eyelight Vita DHG cung cấp Vitamin cho mắt (10ml)</p>
+                            <span class="product-price">24.800 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-19.png" alt="Lutein" class="product-image">
+                            <p class="product-desc">VViên uống giúp tăng cường thị lực cho mắt, giúp mắt khỏe mạnh Lutein Nature's Bounty (30 viên)</p>
+                            <span class="product-price">256.000 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-20.png" alt="Mặt nạ mắt" class="product-image">
+                            <p class="product-desc">Mặt nạ xông hơi mắt MegRhythm KAO hương hoa cúc dễ chịu, thư giãn đôi mắt (5 miếng)</p>
+                            <span class="product-price">126.000 đ/Hộp</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                        <article class="product-card small-card">
+                            <img src="../../assets/images/image-2.png" alt="Nước muối sinh lý" class="product-image">
+                            <p class="product-desc">Nước muối sinh lý NaCl 0.9% giúp rửa mắt, mũi, tai, vết thương (100ml)</p>
+                            <span class="product-price">55.000 đ/Chai</span>
+                            <button class="btn btn-buy" type="button">+ Chọn mua</button>
+                        </article>
+                    </div>
+                    <button class="arrow-btn prev-btn hidden" type="button" data-target="eye-row" aria-label="Quay lại sản phẩm Mắt">
+                        <img src="../../assets/icons/arrow-right.png" alt="Prev">
+                    </button>
+                    <button class="arrow-btn next-btn" type="button" data-target="eye-row" aria-label="Xem thêm sản phẩm Mắt">
+                        <img src="../../assets/icons/arrow-right.png" alt="Next">
+                    </button>
+                </div>
+            </section>
+
+            <section class="health-section" id="health-section">
+                <div class="section-title">Tra cứu bệnh</div>
+                <div class="health-grid">
+                    <article class="health-card">
+                        <img src="../../assets/images/health-nam.png" alt="Bệnh nam giới" class="health-image">
+                        <h3>Bệnh nam giới</h3>
+                        <ul>
+                            <li>Lão hóa ở nam</li>
+                            <li>Rối loạn cương dương</li>
+                            <li>Huyết áp cao</li>
+                        </ul>
+                        <a href="#">Tìm hiểu thêm</a>
+                    </article>
+                    <article class="health-card">
+                        <img src="../../assets/images/health-nu.png" alt="Bệnh nữ giới" class="health-image">
+                        <h3>Bệnh nữ giới</h3>
+                        <ul>
+                            <li>Tiền kinh nguyệt</li>
+                            <li>Tiền mãn kinh</li>
+                            <li>Chu kỳ kinh</li>
+                        </ul>
+                        <a href="#">Tìm hiểu thêm</a>
+                    </article>
+                    <article class="health-card">
+                        <img src="../../assets/images/health-nguoi-gia.png" alt="Bệnh người già" class="health-image">
+                        <h3>Bệnh người già</h3>
+                        <ul>
+                            <li>Alzheimer</li>
+                            <li>Parkinson</li>
+                            <li>Suy giảm chức năng</li>
+                        </ul>
+                        <a href="#">Tìm hiểu thêm</a>
+                    </article>
+                    <article class="health-card">
+                        <img src="../../assets/images/health-tre-em.png" alt="Bệnh trẻ em" class="health-image">
+                        <h3>Bệnh trẻ em</h3>
+                        <ul>
+                            <li>Bé ho, sốt</li>
+                            <li>Viêm họng</li>
+                            <li>Tắc nghẽn mũi</li>
+                        </ul>
+                        <a href="#">Tìm hiểu thêm</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="seasonal-section" id="seasonal-section">
+                <div class="section-title">Bệnh theo mùa</div>
+                <div class="carousel-wrapper">
+                    <div class="seasonal-grid" id="seasonalGrid">
+                    <!-- Các card hiện sẵn -->
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-1.png" alt="Bệnh viêm xoang" class="seasonal-image">
+                        <span>Bệnh viêm xoang</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-2.png" alt="Bệnh sổ mũi" class="seasonal-image">
+                        <span>Bệnh sổ mũi</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-3.png" alt="Bệnh cúm" class="seasonal-image">
+                        <span>Bệnh cúm</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-4.png" alt="Bệnh dị ứng" class="seasonal-image">
+                        <span>Bệnh dị ứng</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-5.png" alt="Trào ngược dạ dày" class="seasonal-image">
+                        <span>Trào ngược dạ dày</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-6.png" alt="Đau mắt đỏ" class="seasonal-image">
+                        <span>Đau mắt đỏ</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-7.png" alt="Sốt phát ban" class="seasonal-image">
+                        <span>Sốt phát ban</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-8.png" alt="Đau cơ xương khớp" class="seasonal-image">
+                        <span>Đau cơ xương khớp</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-9.png" alt="Bệnh viêm xoang" class="seasonal-image">
+                        <span>Viêm họng cấp</span>
+                    </article>
+                    <article class="seasonal-card">
+                        <img src="../../assets/images/seasonal-10.png" alt="Bệnh sổ mũi" class="seasonal-image">
+                        <span>Tay chân miệng</span>
+                    </article>
+                    </div>
+
+                    <!-- Nút mũi tên -->
+                    <button class="arrow-btn prev-btn hidden" type="button" data-target="seasonalGrid" aria-label="Quay lại bệnh theo mùa">
+                        <img src="../../assets/icons/arrow-right.png" alt="Prev">
+                    </button>
+                    <button class="arrow-btn next-btn" type="button" data-target="seasonalGrid" aria-label="Xem thêm bệnh theo mùa">
+                        <img src="../../assets/icons/arrow-right.png" alt="Next">
+                    </button>
+                </div>
+                </section>
+
+            <section class="service-section">
+                <article class="service-card">
+                    <a href="#" class="link">
+                    <strong>Giao hàng siêu tốc</strong>
+                    <p>Giao nhanh trong thành phố</p>
+                   </a>
+                </article>
+                <article class="service-card">
+                    <a href="#" class="link">
+                    <strong>Miễn phí vận chuyển</strong>
+                    <p>Cho đơn hàng đủ điều kiện</p>
+                    </a>
+                </article>
+                <article class="service-card">
+                    <a href="#" class="link">
+                    <strong>Đủ thuốc chuẩn</strong>
+                    <p>Thuốc chính hãng, an toàn</p>
+                     </a>
+                </article>
+                <article class="service-card">
+                    <a href="#" class="link">
+                    <strong>Nhà thuốc gần bạn</strong>
+                    <p>Hệ thống nhà thuốc tiện lợi</p>
+                     </a>
+                </article>
+            </section>
+        </main>
+
+        <footer class="page-footer">
+            <div class="footer-content">
+                <div>
+                    <p>Nhà thuốc NHƯ Ý</p>
+                    <p>Địa chỉ: 180 Cao Lỗ, Phường Chánh Hưng, TP. Hồ Chí Minh</p>
+                </div>
+                <div>
+                    <h2>Thông tin liên hệ</h2>
+                    <p>
+                        <a class="email-link" href="mailto:nguyenthanhlong2005thd@gmail.com">
+                            Email: nguyenthanhlong2005thd@gmail.com
+                        </a>
+                    </p>
+                    <p>
+                        <a class="zalo-link" href="https://zalo.me">
+                            Sđt: 0947176979
+                        </a>
+                    </p> <br>
+                    <div class="quick-links-container">
+                <a href="https://github.com/NgnThnhLng05">
+                    <div class="quick-icon"><img src="../../assets/icons/github-sign.png" alt="github icon"></div>
+                </a>
+                <a href="https://www.facebook.com/share/1E4pssJuMP/?mibextid=wwXIfr">
+                    <div class="quick-icon"><img src="../../assets/icons/facebook.png" alt="Facebook icon"></div>
+                </a>
+                <a href="https://www.instagram.com/_nguyn.thanhlong">
+                    <div class="quick-icon"><img src="../../assets/icons/instagram.png" alt="Instagram icon"></div>
+                </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-copy">© 2026 Nhà thuốc NHƯ Ý. Tất cả quyền được bảo lưu.</div>
+        </footer>
+          <p class="footer-copy">Nguyễn Thành Long - D23_TH03 - DH52301081 - Nhóm Thứ 3 Ca 2</p>
+        <div class="product-modal hidden" id="productModal">
+            <div class="modal-backdrop" data-modal-close></div>
+            <div class="modal-card">
+                <button class="modal-close" type="button" data-modal-close>&times;</button>
+                <div class="modal-body">
+                    <div class="modal-image">
+                        <img src="" alt="" id="modalProductImage">
+                    </div>
+                    <div class="modal-info">
+                        <span class="modal-tag">Miễn phí vận chuyển cho mọi đơn hàng 0đ</span>
+                        <h2 id="modalProductTitle">Tên sản phẩm</h2>
+                        <div class="modal-price-row">
+                            <span id="modalProductPrice">0 đ</span>
+                            <del id="modalProductOldPrice"></del>
+                        </div>
+                        <p class="modal-desc" id="modalProductDesc">Mô tả sản phẩm và ưu đãi sẽ hiện ở đây khi bạn chọn mua.</p>
+
+                        <div class="modal-quantity">
+                            <label>Số lượng</label>
+                            <div class="quantity-control">
+                                <button class="qty-btn" type="button" data-action="decrease">−</button>
+                                <span id="modalQty">1</span>
+                                <button class="qty-btn" type="button" data-action="increase">+</button>
+                            </div>
+                        </div>
+
+                        <div class="modal-actions">
+                            <button class="btn btn-secondary" type="button" id="modalAddCart">Thêm vào giỏ hàng</button>
+                            <button class="btn btn-primary" type="button" id="modalBuyNow">Mua ngay</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-notification hidden" id="cartToast">
+        <div class="toast-icon">✓</div>
+        <span>Đã thêm vào giỏ hàng thành công!</span>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal hidden" id="cartModal">
+        <div class="modal-backdrop" data-cart-close></div>
+        <div class="cart-modal-card">
+            <div class="cart-modal-header">
+                <h2>Giỏ hàng</h2>
+                <button class="modal-close" type="button" data-cart-close>&times;</button>
+            </div>
+            <div class="cart-modal-body">
+                <div class="cart-items-container" id="cartItemsContainer">
+                    <!-- Cart items will be rendered here -->
+                </div>
+                <div class="cart-empty" id="cartEmpty">
+                    <p>Giỏ hàng của bạn đang trống</p>
+                </div>
+            </div>
+            <div class="cart-modal-footer" id="cartFooter">
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Tạm tính:</span>
+                        <span id="cartSubtotal">0 đ</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Giảm giá:</span>
+                        <span id="cartDiscount">0 đ</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Tổng tiền:</span>
+                        <span id="cartTotal">0 đ</span>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkoutBtn">Mua hàng</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/flash-sale-timer.js"></script>
+    <script src="../js/seasonal.js"></script>
+    <script src="../js/cart.js"></script>
+    <script>
+        // Handle dropdown menu clicks
+        document.querySelectorAll('.dropdown-menu a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const href = this.getAttribute('href');
+                const target = document.querySelector(href);
+                
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            const dropdown = document.querySelector('.nav-dropdown');
+            if (!dropdown.contains(e.target)) {
+                // Dropdown will hide automatically via CSS
+            }
+        });
+    </script>
+</body>
+</html>
